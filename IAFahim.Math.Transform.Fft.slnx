@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/bench/">
+    <Project Path="bench/IAFahim.Math.Transform.Fft.Bench/IAFahim.Math.Transform.Fft.Bench.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/IAFahim.Math.Transform.Fft/IAFahim.Math.Transform.Fft.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/IAFahim.Math.Transform.Fft.Tests/IAFahim.Math.Transform.Fft.Tests.csproj" />
+  </Folder>
+</Solution>
